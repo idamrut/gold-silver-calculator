@@ -1,0 +1,25 @@
+{
+  "name": "सुवर्ण आणि चांदी दर गणक (Gold & Silver Rate)",
+  "short_name": "Gold Silver Rate",
+  "description": "XAU/USD आणि XAG/USD वरून भारतीय बाजारभावानुसार 10 ग्रॅम सोने व चांदी दर गणक",
+  "start_url": "/gold-silver-calculator/",
+  "scope": "/gold-silver-calculator/",
+  "display": "standalone",
+  "background_color": "#0b0f19",
+  "theme_color": "#f59e0b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2534/2534204.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2534/2534204.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
